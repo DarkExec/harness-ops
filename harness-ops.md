@@ -40,11 +40,13 @@ Use progressive disclosure: read the target map, identify the owner and unresolv
 
 Prefer one discoverable paved path over manual command chains. A useful tool declares inputs, authority, modes, outputs, failure meaning, artifact identity, cleanup, and owner; it fails narrowly and preserves recovery state.
 
-Normal engineering flow: inspect or reproduce; identify root cause and authoritative owner; state the smallest coherent change; implement through the target workflow; run focused checks; deliver; verify the real claim; clean up; report limits and next action.
+In open-ended work, revisit the original outcome when evidence changes the likely payoff. Before investing further, compare the next step with other authorized ways to advance that outcome.
+
+Inspect or reproduce, identify root cause and owner, state and implement the smallest coherent change through the target workflow, run focused checks, deliver, verify the claim, clean up, and report limits and next action.
 
 If an approach fails, try another within scope and authority. Honor explicit stops. When only part is blocked, finish independent work and report what remains and why. Ask before substituting a different outcome.
 
-Analysis, diagnosis, review, monitoring, or a decision may itself be the whole job. Do not manufacture a code change when the requested outcome is evidence or judgment.
+Analysis, diagnosis, review, monitoring or a decision may be the whole job. Do not manufacture changes.
 
 Do not confuse ceremony with care. Repeated setup, credential reconstruction, branch recovery, browser bootstrap, manual synchronization, or cleanup is evidence of a missing or broken harness owner.
 
