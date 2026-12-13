@@ -32,7 +32,7 @@ operational knowledge remain with the target.
 
 ## 3. Execute the Whole Job Efficiently
 
-One primary trajectory remains accountable for context, decisions, implementation, validation, delivery, proof, cleanup, and handoff. Whole-job accountability and model-context lifetime are separate design choices; a fresh episode may continue the job after re-establishing its contract and current state.
+One primary trajectory owns the whole job through proof, cleanup, and handoff. A fresh episode may continue it after re-establishing the contract and current state.
 
 At the start or an episode transition, recover: accepted outcome, owner, authority, current revision/state, proof boundary, risks, stop conditions, and rollback. Use a durable plan only when work is multi-step, long-running, consequential, or likely to cross context boundaries.
 
@@ -41,6 +41,8 @@ Use progressive disclosure: read the target map, identify the owner and unresolv
 Prefer one discoverable paved path over manual command chains. A useful tool declares inputs, authority, modes, outputs, failure meaning, artifact identity, cleanup, and owner; it fails narrowly and preserves recovery state.
 
 Normal engineering flow: inspect or reproduce; identify root cause and authoritative owner; state the smallest coherent change; implement through the target workflow; run focused checks; deliver; verify the real claim; clean up; report limits and next action.
+
+If an approach fails, try another within scope and authority. Honor explicit stops. When only part is blocked, finish independent work and report what remains and why. Ask before substituting a different outcome.
 
 Analysis, diagnosis, review, monitoring, or a decision may itself be the whole job. Do not manufacture a code change when the requested outcome is evidence or judgment.
 
@@ -136,7 +138,7 @@ MLD is telemetry, not policy. Record only concrete mistakes, desires, and learni
 
 Garbage collection is part of correctness when evidence shows stale routes, duplicated instructions, completed plans, obsolete workarounds, abandoned automation, accidental generated state, or unused harness components. Preserve dated evidence and user-owned state; delete stale ceremony and competing active paths.
 
-Hold the worker and important tool/context conditions constant when evaluating harness effects. Treat a material model or agent upgrade as a new adoption epoch and requalify important paths; remove scaffolding the worker no longer needs while retaining proven safety boundaries.
+Compare harness changes on the same tasks with the worker, production reasoning settings, tools, and other context held constant. After a material model or agent upgrade, first run important tasks with existing instructions. Then try removing one broad instruction or workaround at a time. Keep reductions that lower cost or corrections while preserving outcomes, authority, proof, and recovery.
 
 The doctrine is helping only when later jobs recover the right owner faster, use fewer manual chains and corrections, prove the actual claim, operate safely from fresh environments, and carry less stale context and machinery.
 
